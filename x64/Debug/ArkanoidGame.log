@@ -1,0 +1,14 @@
+﻿  Ball.cpp
+D:\Projects\Course_lessons\ArkanoidGame\Ball.cpp(21,33): warning C4244: 'argument': conversion from 'unsigned int' to 'float', possible loss of data
+D:\Projects\Course_lessons\ArkanoidGame\Ball.cpp(21,22): warning C4244: 'argument': conversion from 'unsigned int' to 'float', possible loss of data
+D:\Projects\Course_lessons\ArkanoidGame\Ball.cpp(32,14): warning C4305: '+=': truncation from 'double' to 'T'
+D:\Projects\Course_lessons\ArkanoidGame\Ball.cpp(32,14): warning C4305:         with
+D:\Projects\Course_lessons\ArkanoidGame\Ball.cpp(32,14): warning C4305:         [
+D:\Projects\Course_lessons\ArkanoidGame\Ball.cpp(32,14): warning C4305:             T=float
+D:\Projects\Course_lessons\ArkanoidGame\Ball.cpp(32,14): warning C4305:         ]
+D:\Projects\Course_lessons\ArkanoidGame\Ball.cpp(33,14): warning C4305: '+=': truncation from 'double' to 'T'
+D:\Projects\Course_lessons\ArkanoidGame\Ball.cpp(33,14): warning C4305:         with
+D:\Projects\Course_lessons\ArkanoidGame\Ball.cpp(33,14): warning C4305:         [
+D:\Projects\Course_lessons\ArkanoidGame\Ball.cpp(33,14): warning C4305:             T=float
+D:\Projects\Course_lessons\ArkanoidGame\Ball.cpp(33,14): warning C4305:         ]
+  ArkanoidGame.vcxproj -> D:\Projects\Course_lessons\ArkanoidGame\x64\Debug\ArkanoidGame.exe

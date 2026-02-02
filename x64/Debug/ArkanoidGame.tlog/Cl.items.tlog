@@ -1,0 +1,16 @@
+D:\Projects\Course_lessons\ArkanoidGame\Application.cpp;D:\Projects\Course_lessons\ArkanoidGame\x64\Debug\Application.obj
+D:\Projects\Course_lessons\ArkanoidGame\Ball.cpp;D:\Projects\Course_lessons\ArkanoidGame\x64\Debug\Ball.obj
+D:\Projects\Course_lessons\ArkanoidGame\Boxes.cpp;D:\Projects\Course_lessons\ArkanoidGame\x64\Debug\Boxes.obj
+D:\Projects\Course_lessons\ArkanoidGame\GameState.cpp;D:\Projects\Course_lessons\ArkanoidGame\x64\Debug\GameState.obj
+D:\Projects\Course_lessons\ArkanoidGame\Platform.cpp;D:\Projects\Course_lessons\ArkanoidGame\x64\Debug\Platform.obj
+D:\Projects\Course_lessons\ArkanoidGame\Buffs.cpp;D:\Projects\Course_lessons\ArkanoidGame\x64\Debug\Buffs.obj
+D:\Projects\Course_lessons\ArkanoidGame\Sprite.cpp;D:\Projects\Course_lessons\ArkanoidGame\x64\Debug\Sprite.obj
+D:\Projects\Course_lessons\ArkanoidGame\Game.cpp;D:\Projects\Course_lessons\ArkanoidGame\x64\Debug\Game.obj
+D:\Projects\Course_lessons\ArkanoidGame\GameMain.cpp;D:\Projects\Course_lessons\ArkanoidGame\x64\Debug\GameMain.obj
+D:\Projects\Course_lessons\ArkanoidGame\GameStatePauseMenu.cpp;D:\Projects\Course_lessons\ArkanoidGame\x64\Debug\GameStatePauseMenu.obj
+D:\Projects\Course_lessons\ArkanoidGame\GameStateGameOver.cpp;D:\Projects\Course_lessons\ArkanoidGame\x64\Debug\GameStateGameOver.obj
+D:\Projects\Course_lessons\ArkanoidGame\GameStateMainMenu.cpp;D:\Projects\Course_lessons\ArkanoidGame\x64\Debug\GameStateMainMenu.obj
+D:\Projects\Course_lessons\ArkanoidGame\GameStatePlaying.cpp;D:\Projects\Course_lessons\ArkanoidGame\x64\Debug\GameStatePlaying.obj
+D:\Projects\Course_lessons\ArkanoidGame\GameStateRecords.cpp;D:\Projects\Course_lessons\ArkanoidGame\x64\Debug\GameStateRecords.obj
+D:\Projects\Course_lessons\ArkanoidGame\Menu.cpp;D:\Projects\Course_lessons\ArkanoidGame\x64\Debug\Menu.obj
+D:\Projects\Course_lessons\ArkanoidGame\Text.cpp;D:\Projects\Course_lessons\ArkanoidGame\x64\Debug\Text.obj
